@@ -1,0 +1,458 @@
+/* Reset & Variabel Warna */
+:root {
+  --primary: #0f4c81;
+  --primary-dark: #093256;
+  --accent: #25d366;
+  --accent-dark: #1ebe5d;
+  --text-dark: #1f2937;
+  --text-muted: #6b7280;
+  --bg-light: #f3f4f6;
+  --white: #ffffff;
+  --radius: 8px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+.logo-img {
+  width: 42px;         /* Ubah angka ini untuk mengatur lebar lingkaran */
+  height: 42px;        /* Samakan angkanya dengan width agar tetap bulat sempurna */
+  border-radius: 50%;  /* Biarkan 50% agar tetap bulat */
+  object-fit: cover;   /* Biarkan cover agar gambar tidak gepeng */
+  border: 2px solid var(--primary); /* Hapus baris ini jika tidak mau ada garis tepi */
+}
+
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--accent-dark);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.btn-nav {
+  background: var(--primary);
+  color: var(--white) !important;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+/* Hero Section */
+/* Hero Section dengan Gambar Latar Belakang */
+.hero {
+  /* Lapisan biru gelap transparan di atas gambar agar tulisan tetap terbaca jelas */
+  background-image: 
+    linear-gradient(rgba(9, 50, 86, 0.8), rgba(15, 76, 129, 0.75)),
+    url("1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: var(--white);
+  padding: 100px 0;
+  text-align: center;
+}
+
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--white);
+  padding: 12px 24px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid var(--white);
+  color: var(--white);
+  padding: 10px 24px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background: var(--white);
+  color: var(--primary);
+}
+
+/* Sections Umum */
+.section {
+  padding: 70px 0;
+}
+
+.bg-light {
+  background: var(--bg-light);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+}
+
+/* Grid Kartu Layanan */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--white);
+  padding: 24px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-top: 4px solid var(--primary);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+}
+
+.card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Alur Kerja */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  text-align: center;
+}
+
+.step-item {
+  background: var(--white);
+  padding: 24px;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.step-number {
+  width: 45px;
+  height: 45px;
+  background: var(--primary);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.step-item h3 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.step-item p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Cek Syarat Interaktif */
+.checker-box {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.checker-box label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.checker-box select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.syarat-result {
+  background: var(--bg-light);
+  padding: 20px;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+
+.syarat-result ul {
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+.syarat-result li {
+  margin-bottom: 6px;
+}
+
+.full-width {
+  width: 100%;
+  text-align: center;
+}
+
+/* FAQ Accordion */
+.faq-list {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--white);
+  margin-bottom: 12px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 18px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 0 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  color: var(--text-muted);
+}
+
+.faq-item.active .faq-answer {
+  padding: 0 20px 18px;
+  max-height: 200px;
+}
+
+/* Footer */
+.footer {
+  background: var(--primary-dark);
+  color: var(--white);
+  padding-top: 50px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-bottom: 40px;
+}
+
+.footer h3, .footer h4 {
+  margin-bottom: 12px;
+}
+
+.footer p {
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.2);
+  font-size: 0.85rem;
+}
+
+/* Tombol WhatsApp Mengambang */
+.floating-wa {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: var(--accent);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.floating-wa:hover {
+  background-color: var(--accent-dark);
+  transform: translateY(-3px);
+}
+
+/* Responsivitas Mobile */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .floating-wa {
+    padding: 14px;
+    border-radius: 50%;
+    bottom: 18px;
+    right: 18px;
+  }
+
+  .floating-wa span {
+    display: none;
+  }
+}
+.social-icon {
+  width: 80px;
+  height: 80px;
+  background: var(--white);      /* Latar belakang bulatan warna putih solid */
+  color: var(--primary-dark);    /* Warna ikon menjadi biru gelap agar kontras */
+  border-radius: 50%;            /* Bentuk bulat sempurna */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.social-icon:hover {
+  background: var(--accent);     /* Berubah hijau saat disentuh/di-hover */
+  color: var(--white);           /* Ikon menjadi putih saat di-hover */
+  transform: translateY(-3px);
+}
